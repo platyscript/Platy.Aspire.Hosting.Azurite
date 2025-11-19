@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E5C66C62-20DF-438C-9E63-7C408077C518}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Platy.Aspire.Hosting.Azurite", "src\Platy.Aspire.Hosting.Azurite\Platy.Aspire.Hosting.Azurite.csproj", "{1E05C409-135D-4822-81D6-7B4BEE36B654}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{7951966A-B5FF-43FD-84D9-386E90A7F37A}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitattributes = .gitattributes
+		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		Directory.Build.targets = Directory.Build.targets
+		Directory.Packages.props = Directory.Packages.props
+		LICENSE = LICENSE
+		README.md = README.md
+		.github\workflows\ci.yml = .github\workflows\ci.yml
+		.github\workflows\publish.yml = .github\workflows\publish.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0C9E4466-AA40-44E6-8CB9-7C1E8D4EA41B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test.AppHost", "tests\Test.AppHost\Test.AppHost.csproj", "{5451D9DE-4387-4607-B308-DF14647925F8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1E05C409-135D-4822-81D6-7B4BEE36B654} = {E5C66C62-20DF-438C-9E63-7C408077C518}
+		{5451D9DE-4387-4607-B308-DF14647925F8} = {0C9E4466-AA40-44E6-8CB9-7C1E8D4EA41B}
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E05C409-135D-4822-81D6-7B4BEE36B654}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E05C409-135D-4822-81D6-7B4BEE36B654}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E05C409-135D-4822-81D6-7B4BEE36B654}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E05C409-135D-4822-81D6-7B4BEE36B654}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5451D9DE-4387-4607-B308-DF14647925F8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5451D9DE-4387-4607-B308-DF14647925F8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5451D9DE-4387-4607-B308-DF14647925F8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5451D9DE-4387-4607-B308-DF14647925F8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

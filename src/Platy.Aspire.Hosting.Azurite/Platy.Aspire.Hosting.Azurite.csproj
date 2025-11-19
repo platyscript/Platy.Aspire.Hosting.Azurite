@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Aspire.Hosting"/>
+    <PackageReference Include="AspNetCore.HealthChecks.Azure.Storage.Blobs"/>
+    <PackageReference Include="Azure.Identity"/>
+    <PackageReference Include="Microsoft.SourceLink.GitHub"/>
+  </ItemGroup>
+  
+  <PropertyGroup>
+    <AssemblyName>Platy.Aspire.Hosting.Azurite</AssemblyName>
+    <PackageId>Platy.Aspire.Hosting.Azurite</PackageId>
+    <Title>Platy.Aspire.Hosting.Azurite</Title>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <Authors>Trelston Moraes (@tremorscript)</Authors>
+    <Company>tremorscript.com</Company>
+    <Description>Azurite support for .NET Aspire</Description>
+    <Summary>Azurite support for .NET Aspire</Summary>
+    <PackageProjectUrl>Platy.Aspire.Hosting.Azurite</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <RepositoryUrl>https://github.com/tremorscript/Platy.Aspire.Hosting.Azurite</RepositoryUrl>
+    <PackageTags>aspire;integration;hosting;azurite</PackageTags>
+    <Version>0.1.3</Version>
+    <PackageReleaseNotes>
+      * Net9
+    </PackageReleaseNotes>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>
+  </PropertyGroup>
+  
+  <ItemGroup>
+    <None Include="$(SolutionDir)LICENSE" Pack="true" PackagePath=""/>
+    <None Include="$(SolutionDir)README.md" Pack="true" PackagePath=""/>
+  </ItemGroup>
+</Project>
