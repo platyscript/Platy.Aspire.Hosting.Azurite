@@ -18,17 +18,17 @@
     <PackageId>Platy.Aspire.Hosting.Azurite</PackageId>
     <Title>Platy.Aspire.Hosting.Azurite</Title>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <Authors>Trelston Moraes (@tremorscript)</Authors>
-    <Company>tremorscript.com</Company>
+    <Authors>Trelston Moraes (@platyscript)</Authors>
+    <Company>platyscript.com</Company>
     <Description>Azurite support for .NET Aspire</Description>
     <Summary>Azurite support for .NET Aspire</Summary>
     <PackageProjectUrl>Platy.Aspire.Hosting.Azurite</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <IncludeContentInPack>true</IncludeContentInPack>
-    <RepositoryUrl>https://github.com/tremorscript/Platy.Aspire.Hosting.Azurite</RepositoryUrl>
+    <RepositoryUrl>https://github.com/platyscript/Platy.Aspire.Hosting.Azurite</RepositoryUrl>
     <PackageTags>aspire;integration;hosting;azurite</PackageTags>
-    <Version>0.1.3</Version>
+    <Version>0.1.4</Version>
     <PackageReleaseNotes>
       * Net9
     </PackageReleaseNotes>
